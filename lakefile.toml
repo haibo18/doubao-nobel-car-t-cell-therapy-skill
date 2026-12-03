@@ -1,0 +1,7 @@
+name = "doubao-nobel-car-t-cell-therapy-skill"
+version = "0.1.0"
+
+[[lean_lib]]
+name = "NobelDaily"
+
+defaultTargets = ["NobelDaily"]
